@@ -6,3 +6,5 @@ find_package(raylib REQUIRED)
 add_subdirectory(engine)
 add_subdirectory(tests)
 add_subdirectory(app)
+
+enable_testing()
