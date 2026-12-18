@@ -1,0 +1,2 @@
+# so git ignores all of the objects file, libraries and executable
+build/
